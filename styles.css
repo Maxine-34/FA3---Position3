@@ -1,0 +1,56 @@
+img {
+    display: block;
+    margin: auto;
+    width: 60%;
+}
+
+.center {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+h1 {
+    padding: 0px;
+    margin-bottom: 4px;
+}
+
+h3 {
+    padding-top: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+p {
+    margin: 2px;
+    padding: 5px;
+    text-align: center;
+}
+
+.content {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color:rgb(105, 158, 219);
+    width: 1000px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+.songlink {
+    border: 3px solid;
+    display: inline-block;
+    background-color: white;
+    padding: 6px;
+    margin-top: 0px;
+    position: sticky;
+    bottom: 10px;
+    left: 20%;
+    font-size: 14px;
+    box-sizing: border-box;
+    text-align: center;
+    width: 380px ;
+}
+
+.play{
+    size: 5px;
+    width: 25%;
+    float: left;
+
+}
